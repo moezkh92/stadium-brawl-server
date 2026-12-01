@@ -1,0 +1,17 @@
+{
+  "name": "stadium-brawl-server",
+  "version": "1.0.0",
+  "description": "Authoritative 1v1 game server for Clown vs Tifo - Stadium Brawl (Colyseus).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@colyseus/ws-transport": "0.16.5",
+    "colyseus": "0.16.5",
+    "colyseus.js": "^0.16.22"
+  }
+}
